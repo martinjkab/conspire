@@ -471,3 +471,4 @@ FodyWeavers.xsd
 
 # Compiled Shader files
 *.spv
+.DS_Store
